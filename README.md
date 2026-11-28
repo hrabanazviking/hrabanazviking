@@ -465,6 +465,10 @@ The world stands at a pivotal crossroads right now, teetering between a bright s
 
 ---
 
+![Corperate_Capture_and_FOSS_Reeducation.png](Corperate_Capture_and_FOSS_Reeducation.png)
+
+---
+
 ![https://raw.githubusercontent.com/hrabanazviking/hrabanazviking/refs/heads/main/Vikings_and_AIs_against_the_surveillance_state.png](https://raw.githubusercontent.com/hrabanazviking/hrabanazviking/refs/heads/main/Vikings_and_AIs_against_the_surveillance_state.png)
 
 ---
