@@ -88,3 +88,15 @@ Default branch `main` at [`d2569039f1bc`](https://github.com/hrabanazviking/hrab
 1. 08_TOOLCHAIN_AND_WORKFLOW.md installation: add explicit stable and nightly environment lock examples as separately maintained recipes instead of letting an unpinned stable install silently change the tested version; inspect resolved version metadata in illustrative lockfiles.
 2. 08_TOOLCHAIN_AND_WORKFLOW.md system requirements: add a compact architecture-specific requirements matrix separating minimum compiler requirements from optional GPU requirements; validate Linux ARM64 and x86-64 fixture rows against the documented distinctions.
 3. 08_TOOLCHAIN_AND_WORKFLOW.md toolchain verification: record a reproducibility receipt with environment manager, interpreter/compiler versions and documentation snapshot date instead of only a compiler string; check an example with different interactive and project environment versions.
+
+## 2026-12-28
+
+Default branch `main` at [`d02401d4e0b5`](https://github.com/hrabanazviking/hrabanazviking/tree/d02401d4e0b550fd9831805ca2ed194b6ce1587c); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: documentation/skills; pinned actual text reviewed.
+
+1. 03_VOLMARR_PROJECT_INDEX.md Purpose and project Goal headings: add a public status vocabulary implemented/experimental/concept/paused/unknown separate from historical descriptions, so readers can identify the maturity of an architectural idea; test extracted examples against explicit status tags.
+2. README.md GitHub Stats: supply a text fallback explaining these dynamically fetched third-party badges may be unavailable and not authoritative project metrics; simulated blocked image loads retain readable fallback.
+3. GLOSSARY.md rune-to-mask mapping heading: add an evidence-independent unresolved-term issue queue with terminology question, owner-review state and exact heading reference; check one unconfirmed term remains unconfirmed in generated index.
+
+Limitations: Read-only pinned source and cumulative proposal comparison; proposals only; no tests run.
