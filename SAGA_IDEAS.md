@@ -100,3 +100,15 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: documentation
 3. GLOSSARY.md rune-to-mask mapping heading: add an evidence-independent unresolved-term issue queue with terminology question, owner-review state and exact heading reference; check one unconfirmed term remains unconfirmed in generated index.
 
 Limitations: Read-only pinned source and cumulative proposal comparison; proposals only; no tests run.
+
+## 2026-12-29
+
+Default branch `main` at [`ca10d6dd3a8a`](https://github.com/hrabanazviking/hrabanazviking/tree/ca10d6dd3a8a832373c912221ed827222e1ecffb); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code reference: 06_PERFORMANCE_SIMD_AND_GPU.md.
+
+1. 06_PERFORMANCE_SIMD_AND_GPU.md §4.1 measurement: add a sample report separating compile time, warmup and measured runtime, preventing incompatible timings from being compared; inspect fictional cold and warmed samples.
+2. 06_PERFORMANCE_SIMD_AND_GPU.md §5.2 host/device pattern: add a worked resource-lifecycle checklist distinguishing allocated, initialized, submitted and synchronized buffer observations; verify a synthetic incomplete transfer cannot claim a valid output.
+3. 06_PERFORMANCE_SIMD_AND_GPU.md §8 version-sensitive items: attach a small compatibility test manifest to each snippet listing source version and expected compile-only versus run observation; validate a sample missing version is marked unverified.
+
+Limitations: Static source review only; no tests executed or code changed.
