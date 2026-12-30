@@ -112,3 +112,23 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code refe
 3. 06_PERFORMANCE_SIMD_AND_GPU.md §8 version-sensitive items: attach a small compatibility test manifest to each snippet listing source version and expected compile-only versus run observation; validate a sample missing version is marked unverified.
 
 Limitations: Static source review only; no tests executed or code changed.
+
+
+## 2026-12-30
+
+Default branch `main` at [`1e5b97a3444f`](https://github.com/hrabanazviking/hrabanazviking/tree/1e5b97a3444f6fd33239b5a5541fcf174ad984d7); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned static review: 09_PATTERNS_GOTCHAS_AND_EXERCISES.md; cumulative SAGA_IDEAS.md reviewed.
+
+1. **09_PATTERNS_GOTCHAS_AND_EXERCISES.md Example 3** — Add a worked empty-list precondition for the mean/last-element example and distinguish intentionally unsupported input.
+   - Payoff: Students understand which assumptions make the shown output valid.
+   - Check: Review two documented inputs, empty and existing populated list.
+2. **09_PATTERNS_GOTCHAS_AND_EXERCISES.md §2.5** — Add a compile-only negative example alongside the overload and constrained generic examples, labeled separately from executable examples.
+   - Payoff: Readers see the distinction between unsupported type and runtime behavior.
+   - Check: Check fixture metadata for accepted and intentionally rejected snippets.
+3. **09_PATTERNS_GOTCHAS_AND_EXERCISES.md §4** — Provide example identifiers linking exercises to relevant idioms and gotchas without embedding solutions.
+   - Payoff: Enables targeted study and reliable navigation.
+   - Check: Check three exercise IDs and their heading targets.
+
+Coverage note: Non-code reference material; no actual Mojo compiler verification.
+
