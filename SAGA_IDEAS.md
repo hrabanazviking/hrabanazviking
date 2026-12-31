@@ -132,3 +132,19 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned static
 
 Coverage note: Non-code reference material; no actual Mojo compiler verification.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`b7304055e44f`](https://github.com/hrabanazviking/hrabanazviking/tree/b7304055e44f85e19d0e59719a87d8e2188109d3); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **GLOSSARY.md How To Use This Glossary** — Provide a compact table of field meanings and whether each is required for an entry
+   - Payoff: Facilitates repeatable contributions without guessing entry structure
+   - Check: Manually compare sample complete and optional field entries
+2. **README.md My ultimate dream projects** — Add an explicit editorial convention for marking aspirational descriptions versus linked delivered artifacts
+   - Payoff: Readers can distinguish vision from evidence of release
+   - Check: Inspect a synthetic dream entry and an independently labeled artifact
+
+Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
