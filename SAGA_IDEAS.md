@@ -148,3 +148,16 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Inspect a synthetic dream entry and an independently labeled artifact
 
 Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`c34a65be90fc`](https://github.com/hrabanazviking/hrabanazviking/tree/c34a65be90fc9a40cf4d40e644c0631ac38bd411); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **README.md opening navigation** — Machine-readable link intent: Mark same-tree documentation, separate repositories, and external profiles using explicit categories in a generated index.
+   - Payoff: Readers can tell which links remain usable offline.
+   - Check: Static fixture for relative, repo and external URLs..
+
+Coverage note: 1 qualifying public proposals; bounded sample, no code changes or tests executed.
